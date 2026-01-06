@@ -34,10 +34,15 @@ setToDos(toDos.filter(todo=>todo.id!==obj))
 
 toDos.map((obj)=>{
 
-     return (<div className="todos">
+     return obj.status?null:(
+      
+     <div className="todos">
         <div className="todo">
           <div className="left">
-            <input value={obj.status} type="checkbox" name="" id="" />
+            <input  value={obj.status} type="checkbox" name="" id="" />
+            {
+              console.log(obj)
+            }
             <p>{obj.text}</p>
           </div>
           <div className="right">
@@ -45,11 +50,15 @@ toDos.map((obj)=>{
           </div>
         </div>
       </div>
+
      )
+
+
 })
 
-
 }
+
+
 
     </div>
     </>
